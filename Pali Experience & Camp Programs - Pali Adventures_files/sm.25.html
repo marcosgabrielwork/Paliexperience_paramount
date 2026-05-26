@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<!-- saved from url=(0064)https://static.addtoany.com/menu/sm.25.html#type=core&event=load -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><title>A2A</title><meta name="robots" content="noindex"><script>
+!function(e){var o=document.cookie,t=0<o.length;var n,a={feed:[],page:[]};t&&["feed","page"].forEach(function(e){var t=e+"_services",n=o.indexOf(t+"=");-1!=n&&(-1==(t=o.indexOf(";",n=n+t.length+1))&&(t=o.length),n=decodeURIComponent(o.substring(n,t)),a[e]=n.split(","))}),n={a2a:!0,h1:(t=!1,"function"==typeof performance.getEntriesByType&&(n=(n=performance.getEntriesByType("navigation")[0])&&n.nextHopProtocol?n.nextHopProtocol:"",t=/^http\/1/.test(n)),t),user_services:{feed:a.feed,page:a.page}},e.postMessage&&e.parent.postMessage(n,"*")}(window);</script><style>
+        .captureFixedShim { position: absolute !important; }
+        .captureStickyShim { position: static !important; }
+        .captureHeaderShim { position: relative !important; }
+    </style></head><body style="background-color:transparent"><div id="rating_anchor_fqcew" style="position: fixed; bottom: 8px; right: 8px; z-index: 2147483647; display: block !important; background: transparent !important; border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: initial !important; width: 288px !important;"><template shadowrootmode="open"><style>
+@font-face {
+    font-family: "Inter";
+    src: url("chrome-extension://jpaihclmbopabkcedfdhphihnddnmhjf/assets/fonts/Inter_18pt-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Inter";
+    src: url("chrome-extension://jpaihclmbopabkcedfdhphihnddnmhjf/assets/fonts/Inter_18pt-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Inter";
+    src: url("chrome-extension://jpaihclmbopabkcedfdhphihnddnmhjf/assets/fonts/Inter_18pt-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Inter";
+    src: url("chrome-extension://jpaihclmbopabkcedfdhphihnddnmhjf/assets/fonts/Inter_18pt-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+}
+
+.qcw_rate_lbvg .hidden {
+    display: none;
+}
+
+.qcw_rate_lbvg p {
+    margin: 0;
+}
+
+.qcw_rate_lbvg {
+    width: 288px;
+    background-color: #0C0E12;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #F7F7F7;
+    border: 1px solid #393C3B;
+    border-radius: 8px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 16px;
+    border-bottom: 1px solid #393C3B;
+}
+
+.header__barand_container {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.header__logo {
+    width: 20px;
+    height: 20px;
+    background-color: #fff;
+    border-radius: 4px;
+}
+
+.header__logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.header__title {
+    font-weight: 500;
+}
+
+.header__button_close {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+    transition: all 0.2s ease;
+}
+
+.header__button_close:hover img {
+    filter: brightness(0) saturate(100%) invert(98%) sepia(1%) saturate(2343%) hue-rotate(165deg) brightness(102%) contrast(102%);
+}
+
+.main,
+.thanks_container {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.main__title {
+    text-align: center;
+}
+
+.main__rate_container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.main__rate_button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+    transition: all 0.3s ease;
+}
+
+.main__rate_button:hover {
+    transform: scale(1.2);
+}
+
+.thanks_container__title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.thanks_container__average_rating {
+    text-align: center;
+    color: #CECFD2;
+}
+
+.main__show_option_container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #94979C;
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.main__show_option_container input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.main__show_option_container label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.main__show_option_container label::before {
+    content: "";
+    width: 16px;
+    height: 16px;
+    border: 2px solid #94979C;
+    border-radius: 4px;
+    background-color: transparent;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.main__show_option_container input[type="checkbox"]:checked + label::before {
+    background-color: #1f1f1f;
+    content: "✓";
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.main__show_option_container label:hover::before {
+    border-color: #ffffff;
+}
+
+.main__show_option_container label:hover {
+    color: #ffffff;
+}
+</style><div class="qcw_rate_lbvg" style="display: none;">
+        <header class="header">
+            <div class="header__barand_container">
+                <div class="header__logo">
+                    <img src="chrome-extension://jpaihclmbopabkcedfdhphihnddnmhjf/assets/icons/qc_logo.svg" alt="logo">
+                </div>
+                <p class="header__title">QuickCapture</p>
+            </div>
+            <button class="header__button_close">
+                <img src="chrome-extension://jpaihclmbopabkcedfdhphihnddnmhjf/assets/icons/qc_icon_close.svg" alt="close">
+            </button>
+        </header>
+        <section class="main">
+            <p class="main__title">How was the screenshot? </p>
+            <div class="main__rate_container">
+                <button class="main__rate_button" data-rate="1">
+                    <img src="chrome-extension://jpaihclmbopabkcedfdhphihnddnmhjf/assets/icons/rating/qcw_pouting.png" alt="pouting">
+                </button>
+                <button class="main__rate_button" data-rate="2">
+                    <img src="chrome-extension://jpaihclmbopabkcedfdhphihnddnmhjf/assets/icons/rating/qcw_pensive.png" alt="pensive">
+                </button>
+                <button class="main__rate_button" data-rate="3">
+                    <img src="chrome-extension://jpaihclmbopabkcedfdhphihnddnmhjf/assets/icons/rating/qcw_neutral.png" alt="neutral">
+                </button>
+                <button class="main__rate_button" data-rate="4">
+                    <img src="chrome-extension://jpaihclmbopabkcedfdhphihnddnmhjf/assets/icons/rating/qcw_slightly_smiling.png" alt="like">
+                </button>
+                <button class="main__rate_button" data-rate="5">
+                    <img src="chrome-extension://jpaihclmbopabkcedfdhphihnddnmhjf/assets/icons/rating/qcw_grinning.png" alt="grinning">
+                </button>
+            </div>
+            <div class="main__show_option_container">
+                <input type="checkbox" name="show_option" id="show_option_1">
+                <label for="show_option_1">Don’t ask me again</label>
+            </div>
+        </section>
+        <section class="thanks_container hidden">
+            <div class="thanks_container__title">
+                <p>Thank you!</p>
+                <img src="chrome-extension://jpaihclmbopabkcedfdhphihnddnmhjf/assets/icons/rating/qcw_heart.png" alt="heart">
+            </div>
+            <p class="thanks_container__average_rating">Average user rating: 4.1/5</p>
+        </section>
+    </div></template></div></body></html>
